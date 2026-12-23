@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2ff;
+    text-align: center;
+    padding: 50px;
+}
+
+.result-container {
+    background: white;
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: #234a91;
+}
+
+p {
+    font-size: 20px;
+}
+
+a {
+    display: inline-block;
+    background-color: #234a91;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
