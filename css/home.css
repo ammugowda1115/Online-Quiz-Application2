@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaf2ff;
+    text-align: center;
+}
+
+header {
+    background-color: #234a91;
+    color: white;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    width: 60%;
+    margin: 100px auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #cccccc;
+}
+
+h1 {
+    color: #234a91;
+}
+
+p {
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #234a91;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+}
